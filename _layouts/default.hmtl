@@ -62,6 +62,30 @@
 			<p>
 				<center>Enable game summary images with admin command <code>/game-images on</code></center>
 				<center><img src="images/ds_beta_feed.png"></center>
+				<br>
+				<center><h3>Insights</h3></center>
+				<p>With a Dota Sentry Insights server subscription, ranked game summaries also get <b>Streaks</b> and
+					<b>Meta Grade</b> fields, plus <b>Player Recap</b> and <b>Game Analysis</b> buttons. Press one and an
+					AI-written summary is posted in a thread under the game message.
+				<p>
+				<center><img src="images/ds_insights_1.png"></center>
+				<br>
+				<p>Player Recap highlights how your registered players did, and Game Analysis breaks down which side
+					controlled the game and who stood out.
+				<p>
+				<center><img src="images/ds_insights_2.png"></center>
+				<br>
+				<div style="border: 2px solid #f2a93b; border-radius: 6px; padding: 12px 18px; margin: 20px 0; background: rgba(242, 169, 59, 0.12);">
+					<div style="font-size: 20px; color: #f2a93b; margin-bottom: 4px;">&#9888;&#65039; Required for Insights to work</div>
+					<ul>
+						<li>Game summary images turned on: <code>/game-images on</code></li>
+						<li>These bot permissions in the game channel:
+							<span style="color: #f2a93b;">Create Public Threads</span>,
+							<span style="color: #f2a93b;">Send Messages in Threads</span>, and
+							<span style="color: #f2a93b;">Read Message History</span></li>
+					</ul>
+					Without them, insights won't be posted.
+				</div>
 				<center>Default game summary message</center>
 				<center><img src="images/ds_feed.png"></center>
 				<br>
@@ -113,10 +137,11 @@
 			<h2>Store</h2>
 			<p>Click on the bot icon in discord to find the store. Here you can access more player slots or subscribe to support bot development and costs.
 			<p>
+				<center><img src="images/ds_insights_store.png"></center>
+				<br>
 				<center><img src="images/ds_boost.png"></center>
 				<br>
-				<center><img src="images/ds_plus.png"></center>
-				<br>
+
 
 			<h2>Donations</h2>
 			All donations are appreciated but not required.
