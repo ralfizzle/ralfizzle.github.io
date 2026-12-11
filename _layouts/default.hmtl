@@ -64,9 +64,10 @@
 				<center><img src="images/ds_beta_feed.png"></center>
 				<br>
 				<center><h3>Insights</h3></center>
-				<p>With a Dota Sentry Insights server subscription, ranked game summaries also get <b>Streaks</b> and
-					<b>Meta Grade</b> fields, plus <b>Player Recap</b> and <b>Game Analysis</b> buttons. Press one and an
-					AI-written summary is posted in a thread under the game message.
+				<p>With a Dota Sentry Insights server subscription, ranked game summaries also get <b>Streaks</b>,
+					<b>Today</b>, and <b>Meta Grade</b> fields, plus <b>Player Recap</b> and <b>Game Analysis</b> buttons.
+					Today shows each registered player's win-loss record for the day, so you can see who is on a run. Press
+					a button and an AI-written summary is posted in a thread under the game message.
 				<p>
 				<center><img src="images/ds_insights_1.png"></center>
 				<br>
