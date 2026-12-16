@@ -63,21 +63,32 @@
 				<center>Enable game summary images with admin command <code>/game-images on</code></center>
 				<center><img src="images/ds_beta_feed.png"></center>
 				<br>
-				<center><h3>Insights</h3></center>
-				<p>With a Dota Sentry Insights server subscription, ranked game summaries also get <b>Streaks</b>,
-					<b>Today</b>, and <b>Meta Grade</b> fields, plus <b>Player Recap</b> and <b>Game Analysis</b> buttons.
-					Today shows each registered player's win-loss record for the day, so you can see who is on a run. Press
-					a button and an AI-written summary is posted in a thread under the game message.
+				<center><h3>Ranked Game Summaries</h3></center>
+				<p>With game summary images on, every ranked game summary also gets these fields, free for every server:
+				<ul>
+					<li><b>Streaks</b>: registered players in the game on a win or loss streak of 2 or more.</li>
+					<li><b>Today</b>: each registered player's win-loss record for the day, so you can see who is on a run.</li>
+					<li><b>Duos</b>: how registered players who queued together have done over the last 30 days, and
+						who leads when they ended up on opposite teams.</li>
+					<li><b>Meta Grade</b>: a grade from S to F for each team's lineup, based on how strong and popular
+						each hero is in high-rank games right now.</li>
+				</ul>
 				<p>
 				<center><img src="images/ds_insights_1.png"></center>
 				<br>
-				<p>Player Recap highlights how your registered players did, and Game Analysis breaks down which side
-					controlled the game and who stood out.
+				<center><h3>AI Game Analysis</h3></center>
+				<p>Ranked game summaries also have <b>Player Recap</b> and <b>Game Analysis</b> buttons. Press one and an
+					AI-written summary is posted in a thread under the game message. Player Recap highlights how your
+					registered players did, and Game Analysis breaks down which side controlled the game and who stood out.
+				<p>Every server gets <b>2 free AI analyses each week</b>, shared by everyone in the server and reset on
+					Monday. Opening an analysis someone already started is free. <b>Insights</b> subscribers get unlimited
+					analyses, and their requests go first in the queue.
+				<p>Rate any analysis with &#128077; or &#128078; to help make them better.
 				<p>
 				<center><img src="images/ds_insights_2.png"></center>
 				<br>
 				<div style="border: 2px solid #f2a93b; border-radius: 6px; padding: 12px 18px; margin: 20px 0; background: rgba(242, 169, 59, 0.12);">
-					<div style="font-size: 20px; color: #f2a93b; margin-bottom: 4px;">&#9888;&#65039; Required for Insights to work</div>
+					<div style="font-size: 20px; color: #f2a93b; margin-bottom: 4px;">&#9888;&#65039; Required for AI analyses to work</div>
 					<ul>
 						<li>Game summary images turned on: <code>/game-images on</code></li>
 						<li>These bot permissions in the game channel:
@@ -85,7 +96,7 @@
 							<span style="color: #f2a93b;">Send Messages in Threads</span>, and
 							<span style="color: #f2a93b;">Read Message History</span></li>
 					</ul>
-					Without them, insights won't be posted.
+					Without them, analyses won't be posted.
 				</div>
 				<center>Default game summary message</center>
 				<center><img src="images/ds_feed.png"></center>
@@ -121,6 +132,20 @@
 				<center><img src="images/ds_kda.png"></center>
 				<br>
 
+			<h2>Duo</h2>
+			<p><code>/duo</code> shows who a player wins with among the players registered in the channel, for ranked
+				games. For free you get the top 3 partners over the last 30 days. With <b>Insights</b> you get the full
+				list, who they win and lose against, and other periods: 7 days, 30 days, this year, or all time.
+				<b>Duo stats count ranked games from December 2026 on.</b>
+			<br>
+			<br>
+
+			<h2>Meta Tier List</h2>
+			<p><code>/meta</code> posts the current hero tier list, S to F, rated from high-rank games and updated every
+				day. Free for everyone.
+			<br>
+			<br>
+
 			<h2>Registering a Player</h2>
 			<p>Players can be registered with the bot using their 32 bit steam account id, which can be easily
 				found using Dotabuff or copying the Friend ID from a user's profile in Dota 2.
@@ -136,7 +161,17 @@
 				<br>
 
 			<h2>Store</h2>
-			<p>Click on the bot icon in discord to find the store. Here you can access more player slots or subscribe to support bot development and costs.
+			<p>Click on the bot icon in discord to find the store. Here you can get more player slots or subscribe to
+				Insights to support bot development and costs.
+			<p><b>Insights</b> is a personal subscription. It follows you to every server you are in, and games with
+				your registered players show <b>&#10024; Insights by</b> and your player's name.
+			<table>
+				<tr><th></th><th>Free</th><th>Insights</th></tr>
+				<tr><td>Game feed, stats, <code>/meta</code></td><td>&#10004;&#65039;</td><td>&#10004;&#65039;</td></tr>
+				<tr><td>Streaks, Today, Duos, and Meta Grade on ranked game summaries</td><td>&#10004;&#65039;</td><td>&#10004;&#65039;</td></tr>
+				<tr><td>AI Player Recap and Game Analysis</td><td>2 per server each week</td><td>Unlimited, first in the queue</td></tr>
+				<tr><td><code>/duo</code></td><td>Top 3, last 30 days</td><td>Full list, who you face, any period</td></tr>
+			</table>
 			<p>
 				<center><img src="images/ds_insights_store.png"></center>
 				<br>
