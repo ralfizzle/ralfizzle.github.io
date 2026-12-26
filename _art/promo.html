@@ -1,0 +1,28 @@
+<!doctype html><meta charset="utf-8"><title>Discovery cover, profile banner and share image</title>
+<!-- Open with #cover (1920x1080), #banner (1360x480) or #share (1200x675). Needs scene.png, made by build.sh. -->
+<style>
+@font-face { font-family: Grenze; src: url(../assets/fonts/grenze.woff2); font-weight: 600 700; }
+@font-face { font-family: "Alegreya Sans"; src: url(../assets/fonts/alegreyasans-500.woff2); font-weight: 500; }
+body { margin: 0; overflow: hidden; background: #130d33; color: #fff; }
+div { position: relative; overflow: hidden; background-image: url(scene.png); background-repeat: no-repeat; }
+div::before { content: ""; position: absolute; inset: 0; }
+section { position: absolute; }
+h1 { margin: 0; font: 700 132px/1 Grenze; letter-spacing: -.01em; text-shadow: 0 3px 0 #0d0828, 0 3px 20px #0d0828; }
+p { margin: 14px 0 0; font: 500 50px/1.2 "Alegreya Sans"; font-variant-numeric: lining-nums; text-shadow: 0 2px 0 #0d0828, 0 2px 14px #0d0828; }
+/* Discord's directory tile shows only the centre 60% of the cover (x 385-1545, y 200-850), with the app icon over its bottom left. */
+.cover { width: 1920px; height: 1080px; background-size: 3510px auto; background-position: -1590px 0; }
+.cover::before { background: radial-gradient(ellipse 640px 420px at 690px 430px, #0d0828b8, #0d082800); }
+.cover section { left: 440px; top: 285px; width: 600px; }
+.cover h1 { font-size: 116px; }
+.cover p { font-size: 47px; }
+/* The avatar covers the bottom left of the banner, so it has no text. */
+.banner { width: 1360px; height: 480px; background-size: 1613px auto; background-position: -253px -51px; }
+.share { width: 1200px; height: 675px; background-size: 1367px auto; background-position: -167px 0; }
+.share::before { background: radial-gradient(ellipse 560px 300px at 390px 250px, #0d0828a6, #0d082800); }
+.share section { left: 80px; top: 145px; width: 640px; }
+.share p { font-size: 46px; }
+</style>
+<body><script>
+const k = location.hash.slice(1) || 'cover'
+document.body.innerHTML = `<div class="${k}">` + (k == 'banner' ? '' : '<section><h1>Dota Sentry</h1><p>A Discord bot that tracks<br>your Dota&nbsp;2 games</p></section>') + '</div>'
+</script>

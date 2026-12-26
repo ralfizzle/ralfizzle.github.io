@@ -11,33 +11,34 @@
 
 	{% seo %}
 
-	<meta name="theme-color" content="#0b0916">
+	<meta name="theme-color" content="#231f36">
 	<link rel="icon" type="image/png" href="{{ '/images/ds_512.png' | relative_url }}">
-	<link rel="preload" href="{{ '/assets/fonts/figtree-latin.woff2' | relative_url }}" as="font" type="font/woff2" crossorigin>
+	<link rel="preload" href="{{ '/assets/fonts/grenze.woff2' | relative_url }}" as="font" type="font/woff2" crossorigin>
 	<link rel="stylesheet" href="{{ '/assets/css/site.css?v=' | append: site.github.build_revision | relative_url }}">
 </head>
 
 <body>
-	<header class="top wrap">
-		<a class="brand" href="{{ '/' | relative_url }}"><img src="{{ '/images/ds_512.png' | relative_url }}" alt="" width="36" height="36">Dota Sentry</a>
+	<header><div class="wrap">
+		<a class="brand" href="{{ '/' | relative_url }}"><img src="{{ '/images/ds_512.png' | relative_url }}" alt="" width="40" height="40">Dota Sentry</a>
 		<nav aria-label="Main">
 			<a href="{{ '/#setup' | relative_url }}">Setup</a>
 			<a href="{{ '/#commands' | relative_url }}">Commands</a>
-			<a href="{{ '/#insights' | relative_url }}">Insights</a>
+			<a href="{{ '/#pricing' | relative_url }}">Pricing</a>
 			<a href="{{ site.support_url }}">Support</a>
 		</nav>
-		<a class="button small" href="{{ site.invite_url | escape }}">Add to Discord</a>
-	</header>
+		<a class="button" href="{{ site.invite_url | escape }}">{% include discord-icon.html %}Add to Discord</a>
+	</div></header>
 
 	<main>
 		{{ content }}
 	</main>
 
-	<footer class="wrap">
-		<p>Questions or ideas? Join the <a href="{{ site.support_url }}">support server</a> or email
+	<footer class="band black"><div class="wrap">
+		<p><a class="button" href="{{ site.invite_url | escape }}">{% include discord-icon.html %}Add to Discord</a></p>
+		<p>I’ve been building Dota Sentry on my own since 2017. If something’s broken or you have an idea, tell me in the <a href="{{ site.support_url }}">support server</a> or email
 			<a href="mailto:{{ site.email }}">{{ site.email }}</a>.</p>
-		<p class="fine">Dota Sentry is a fan project and isn't affiliated with Valve or Discord.</p>
-	</footer>
+		<p>Dota Sentry is a fan project and has nothing to do with Valve or Discord.</p>
+	</div></footer>
 </body>
 
 </html>

@@ -23,7 +23,7 @@ tagline: Dota 2 match tracker for Discord
 email: dota.sentry.dev@gmail.com
 baseurl: "" # the subpath of your site, e.g. /blog
 url: "https://dotasentry.net" # the base hostname & protocol for your site, e.g. http://example.com
-description: "A Discord bot that posts your friends' Dota 2 matches when they end, with streaks, draft grades, stats and AI game analysis."
+description: "A Discord bot that tracks your Dota 2 games. Add your friends and it posts the scoreboard after every match, with streaks, draft grades and AI analysis."
 invite_url: "https://discord.com/api/oauth2/authorize?client_id=291447176536522753&permissions=311385246784&scope=bot%20applications.commands"
 support_url: "https://discord.gg/95DpjcXpqz"
 twitter_username: jekyllrb
