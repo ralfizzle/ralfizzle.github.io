@@ -204,7 +204,7 @@
 
 
 			<span class="credits left">Suggestions or Feedback:<a href="mailto:dota.sentry.dev@gmail.com">
-					dota.sentry.dev@gmail.com</a></span>
+					dota.sentry.dev@gmail.com</a> or join the <a href="https://discord.gg/95DpjcXpqz">support server</a></span>
 			{{ content }}
 
 		</section>
