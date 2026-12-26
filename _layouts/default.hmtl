@@ -60,7 +60,7 @@
 			<h2>Dota Feed</h2>
 			<p>Players can be registered with the bot in a channel and new game results will be posted when finished.
 			<p>
-				<center>Enable game summary images with admin command <code>/game-images on</code></center>
+				<center>New servers get game summary images automatically. An admin can turn them on or off with <code>/game-images</code>.</center>
 				<center><img src="images/ds_beta_feed.png"></center>
 				<br>
 				<center><h3>Ranked Game Summaries</h3></center>
@@ -90,7 +90,7 @@
 				<div style="border: 2px solid #f2a93b; border-radius: 6px; padding: 12px 18px; margin: 20px 0; background: rgba(242, 169, 59, 0.12);">
 					<div style="font-size: 20px; color: #f2a93b; margin-bottom: 4px;">&#9888;&#65039; Required for AI analyses to work</div>
 					<ul>
-						<li>Game summary images turned on: <code>/game-images on</code></li>
+						<li>Game summary images, which are on by default for new servers (if yours are off, an admin can use <code>/game-images on</code>)</li>
 						<li>These bot permissions in the game channel:
 							<span style="color: #f2a93b;">Create Public Threads</span>,
 							<span style="color: #f2a93b;">Send Messages in Threads</span>, and
@@ -98,7 +98,7 @@
 					</ul>
 					Without them, analyses won't be posted.
 				</div>
-				<center>Default game summary message</center>
+				<center>Game summary message with images off</center>
 				<center><img src="images/ds_feed.png"></center>
 				<br>
 
