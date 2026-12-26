@@ -18,10 +18,14 @@
 # You can create any custom variable you would like, and they will be accessible
 # in the templates via {{ site.myvariable }}.
 
-title: Dota Sentry - Discord Bot
+title: Dota Sentry
+tagline: Dota 2 match tracker for Discord
 email: dota.sentry.dev@gmail.com
 baseurl: "" # the subpath of your site, e.g. /blog
-url: "" # the base hostname & protocol for your site, e.g. http://example.com
+url: "https://dotasentry.net" # the base hostname & protocol for your site, e.g. http://example.com
+description: "A Discord bot that posts your friends' Dota 2 matches when they end, with streaks, draft grades, stats and AI game analysis."
+invite_url: "https://discord.com/api/oauth2/authorize?client_id=291447176536522753&permissions=311385246784&scope=bot%20applications.commands"
+support_url: "https://discord.gg/95DpjcXpqz"
 twitter_username: jekyllrb
 github_username:  jekyll
 

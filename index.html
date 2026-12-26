@@ -1,0 +1,151 @@
+---
+layout: default
+image:
+  path: /images/ds_share.png
+  width: 1200
+  height: 675
+  alt: "Dota Sentry: your friends' Dota 2 games, posted to Discord"
+---
+<section class="hero wrap">
+	<div>
+		<h1>Your friends’ Dota 2 games, <span>posted to Discord</span></h1>
+		<p class="lead">Dota Sentry tracks the players you pick and posts each match to your channel when it ends, with the scoreboard, streaks and a grade for each draft.</p>
+		<p class="actions"><a class="button" href="{{ site.invite_url | escape }}">Add to Discord</a> <a href="#setup">See how setup works</a></p>
+	</div>
+	<img class="shot" src="images/ds_insights_1.png" width="1170" height="1432" alt="A Dota Sentry post in Discord: a ranked match with today's record, a Meta Grade for each team and the full scoreboard">
+</section>
+
+<section class="band" id="setup">
+	<div class="wrap setup">
+		<div>
+			<h2>Set up in three steps</h2>
+			<ol class="steps">
+				<li><h3>Add the bot</h3>
+					<p><a href="{{ site.invite_url | escape }}">Add Dota Sentry</a> to a server you manage.</p></li>
+				<li><h3>Copy a Friend ID</h3>
+					<p>It’s under the player’s name on their Dota 2 profile. It’s also the number in their Dotabuff link.</p></li>
+				<li><h3>Register the player</h3>
+					<p>Run this in the channel where you want the posts:</p>
+					<p class="command"><b>/register add</b> <span>friend_id</span></p></li>
+			</ol>
+			<p>That’s it. Their next match is posted when it ends.</p>
+		</div>
+		<div>
+			<img class="shot" src="images/dota_id.png" width="949" height="380" alt="A Dota 2 profile with the Friend ID highlighted under the player's name">
+			<ul class="notes">
+				<li>Players need public match data turned on in Dota 2.</li>
+				<li>Stats start when a player is first registered.</li>
+				<li>Each person can register 3 players, up to 10 per server. You can <a href="#insights">add more slots</a>.</li>
+			</ul>
+		</div>
+	</div>
+</section>
+
+<section class="wrap" id="ranked">
+	<h2>More than a scoreboard</h2>
+	<p class="intro">Every ranked match post also shows how your group is doing. It’s free for every server.</p>
+	<div class="fields">
+		<div><h3>Streaks</h3><p>Who’s on a run, and who should maybe take a break.</p>
+<pre class="ansi"><b class="g">+4</b>  Moss
+<b class="g">+2</b>  Tidal
+<b class="r">-3</b>  Beck</pre></div>
+		<div><h3>Today</h3><p>Everyone’s record since the 6 AM Eastern reset.</p>
+<pre class="ansi">Moss   <b class="g">4-1  <i style="--v:80%"></i></b>
+Tidal  <b class="g">3-2  <i style="--v:60%"></i></b>
+Beck   <b class="r">1-3  <i style="--v:25%"></i></b></pre></div>
+		<div><h3>Duos</h3><p>How you do together, and who leads when you end up on opposite teams.</p>
+<pre class="ansi">Moss + Tidal   <b class="g">9-4  <i style="--v:69%"></i></b>
+Moss vs Beck   5-2  <i style="--v:71%"></i>
+Beck vs Tidal  2-2  <i style="--v:50%"></i></pre></div>
+		<div><h3>Meta Grade</h3><p>Each team’s draft, graded S to F by how its heroes do in high-rank games.</p>
+<pre class="ansi">Radiant  <b class="c"><i style="--v:60%"></i></b>  3.0  <b class="c">B</b>
+Dire     <b class="y"><i style="--v:48%"></i></b>  2.4  <b class="y">C+</b></pre></div>
+	</div>
+</section>
+
+<section class="wrap split" id="analysis">
+	<div>
+		<h2>Get an AI breakdown of the game</h2>
+		<p>Ranked posts have two buttons. The answer is posted in a thread under the match, so the channel stays tidy.</p>
+		<p><b>Player Recap</b> covers what your registered players did well.</p>
+		<p><b>Game Analysis</b> covers who controlled the game, who stood out and who struggled.</p>
+		<p>Every server gets 2 free analyses a week, shared by everyone and reset on Monday. Opening one that’s already been made is always free.</p>
+		<details>
+			<summary>Buttons missing or not working?</summary>
+			<p>Match images need to be on. They’re on by default for new servers, and an admin can run <code>/game-images on</code>.</p>
+			<p>In the channel, the bot also needs these permissions: View Channel, Read Message History, Create Public Threads and Send Messages in Threads.</p>
+		</details>
+	</div>
+	<img class="shot" loading="lazy" src="images/ds_insights_2.png" width="1166" height="1018" alt="An AI Player Recap and Game Analysis posted in a Discord thread">
+</section>
+
+<section class="band" id="commands">
+	<div class="wrap">
+		<h2>Settle it with a command</h2>
+		<div class="commands">
+			<dl>
+				<div><dt>/day /week /month /year</dt><dd>Wins and losses for everyone in the channel</dd></div>
+				<div><dt>/top</dt><dd>The top ranked players for each period</dd></div>
+				<div><dt>/stats</dt><dd>One player’s recent averages</dd></div>
+				<div><dt>/streaks</dt><dd>Current win and loss streaks</dd></div>
+			</dl>
+			<dl>
+				<div><dt>/kda</dt><dd>KDA for anyone active in the last 15 days</dd></div>
+				<div><dt>/duo</dt><dd>Who a player wins with in ranked games, from December 2026 on</dd></div>
+				<div><dt>/meta</dt><dd>Today’s hero tier list</dd></div>
+				<div><dt>/help</dt><dd>The command list, right in Discord</dd></div>
+			</dl>
+		</div>
+		<div class="gallery">
+			<img class="shot" loading="lazy" src="images/ds_week.png" width="528" height="524" alt="The /week command: ranked and unranked wins and losses for each player">
+			<div>
+				<img class="shot" loading="lazy" src="images/ds_player_stats.png" width="1016" height="540" alt="The /stats command: a player's average kills, deaths, assists, damage and KDA">
+				<img class="shot" loading="lazy" src="images/ds_streaks.png" width="1016" height="454" alt="The /streaks command: current streaks for active players">
+			</div>
+		</div>
+	</div>
+</section>
+
+<section class="wrap split wide-shot" id="meta">
+	<div>
+		<h2>The hero tier list, updated daily</h2>
+		<p><code>/meta</code> posts every hero from S to F, rated by win rate and popularity in high-rank games. It’s free for everyone.</p>
+	</div>
+	<img class="shot" loading="lazy" src="images/ds_meta.png" width="1300" height="878" alt="The /meta tier list: rows of hero portraits from S to F">
+</section>
+
+<section class="band" id="insights">
+	<div class="wrap">
+		<h2>Free to use, with extras if you want them</h2>
+		<div class="plans">
+			<table>
+				<thead><tr><td></td><th scope="col">Free</th><th scope="col">Insights</th></tr></thead>
+				<tbody>
+					<tr><th scope="row">Match posts, stats and <code>/meta</code></th><td>Yes</td><td>Yes</td></tr>
+					<tr><th scope="row">Streaks, Today, Duos and Meta Grade</th><td>Yes</td><td>Yes</td></tr>
+					<tr><th scope="row">AI recaps and analyses</th><td>2 per server each week</td><td>Unlimited, and first in the queue</td></tr>
+					<tr><th scope="row"><code>/duo</code></th><td>Top 3 partners, last 30 days</td><td>Top 10, who you win and lose against, any period</td></tr>
+				</tbody>
+			</table>
+			<div>
+				<h3>Insights</h3>
+				<p>$1.99 a month. It’s a personal subscription, so it works in every server you’re in.</p>
+				<h3>Boost Max Players</h3>
+				<p>$4.99 for 10 more player slots in one server. Use it with <code>/boost-max-players</code>.</p>
+				<p>To buy either, click the bot’s icon in Discord and open its store.</p>
+			</div>
+		</div>
+	</div>
+</section>
+
+<section class="wrap closing">
+	<h2>Ready for your next match?</h2>
+	<p class="actions"><a class="button" href="{{ site.invite_url | escape }}">Add to Discord</a> <a href="{{ site.support_url }}">Join the support server</a></p>
+	<details class="donate">
+		<summary>Donate to help with server costs</summary>
+		<div>
+			<figure><img loading="lazy" src="images/ds_monero.png" width="200" height="200" alt="Monero donation QR code"><figcaption>Monero</figcaption></figure>
+			<figure><img loading="lazy" src="images/ds_venmo.png" width="626" height="804" alt="Venmo donation QR code"><figcaption>Venmo</figcaption></figure>
+		</div>
+	</details>
+</section>

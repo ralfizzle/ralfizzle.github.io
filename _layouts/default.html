@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+
+	{% if jekyll.environment == 'production' %}
+	{% include analytics.html %}
+	{% endif %}
+
+	{% seo %}
+
+	<meta name="theme-color" content="#0b0916">
+	<link rel="icon" type="image/png" href="{{ '/images/ds_512.png' | relative_url }}">
+	<link rel="preload" href="{{ '/assets/fonts/figtree-latin.woff2' | relative_url }}" as="font" type="font/woff2" crossorigin>
+	<link rel="stylesheet" href="{{ '/assets/css/site.css?v=' | append: site.github.build_revision | relative_url }}">
+</head>
+
+<body>
+	<header class="top wrap">
+		<a class="brand" href="{{ '/' | relative_url }}"><img src="{{ '/images/ds_512.png' | relative_url }}" alt="" width="36" height="36">Dota Sentry</a>
+		<nav aria-label="Main">
+			<a href="{{ '/#setup' | relative_url }}">Setup</a>
+			<a href="{{ '/#commands' | relative_url }}">Commands</a>
+			<a href="{{ '/#insights' | relative_url }}">Insights</a>
+			<a href="{{ site.support_url }}">Support</a>
+		</nav>
+		<a class="button small" href="{{ site.invite_url | escape }}">Add to Discord</a>
+	</header>
+
+	<main>
+		{{ content }}
+	</main>
+
+	<footer class="wrap">
+		<p>Questions or ideas? Join the <a href="{{ site.support_url }}">support server</a> or email
+			<a href="mailto:{{ site.email }}">{{ site.email }}</a>.</p>
+		<p class="fine">Dota Sentry is a fan project and isn't affiliated with Valve or Discord.</p>
+	</footer>
+</body>
+
+</html>
