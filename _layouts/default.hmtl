@@ -147,8 +147,8 @@
 			<br>
 
 			<h2>Registering a Player</h2>
-			<p>Players can be registered with the bot using their 32 bit steam account id, which can be easily
-				found using Dotabuff or copying the Friend ID from a user's profile in Dota 2.
+			<p>Use <code>/register add</code> with the player's <b>Friend ID</b>. It's under their name on their
+				Dota 2 profile, and it's also the number in their Dotabuff link.
 			<p>
 				<center><img src="images/dota_id.png"></center>
 				<br>
